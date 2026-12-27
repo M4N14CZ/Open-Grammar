@@ -18,6 +18,7 @@ pub struct Suggestion {
 #[derive(Default, Debug, Clone)]
 pub struct Overlay;
 
+#[allow(clippy::new_without_default)]
 impl Overlay {
     pub fn new() -> Self {
         Self

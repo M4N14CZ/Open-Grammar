@@ -28,6 +28,7 @@ pub enum ModelRuntime {
 #[derive(Default, Debug)]
 pub struct ModelScanner;
 
+#[allow(clippy::new_without_default)]
 impl ModelScanner {
     pub fn new() -> Self {
         Self
