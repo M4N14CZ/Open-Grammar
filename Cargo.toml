@@ -1,0 +1,17 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/open-grammar-core",
+    "crates/open-grammar-capture",
+    "crates/open-grammar-model",
+    "crates/open-grammar-ui",
+    "crates/open-grammar-daemon",
+]
+default-members = []
+
+[workspace.dependencies]
+tokio = { version = "1", features = ["full"] }
+tracing = "0.1"
+anyhow = "1"
+thiserror = "1"
+clap = { version = "4", features = ["derive"] }

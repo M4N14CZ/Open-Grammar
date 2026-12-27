@@ -1,0 +1,10 @@
+[package]
+name = "open-grammar-model"
+description = "Open-Grammar local model scanner and inference client"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+open-grammar-core = { path = "../open-grammar-core" }
+anyhow = { workspace = true }
+thiserror = { workspace = true }

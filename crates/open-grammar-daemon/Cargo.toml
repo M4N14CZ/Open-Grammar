@@ -1,0 +1,19 @@
+[package]
+name = "open-grammar-daemon"
+description = "Open-Grammar daemon: tray/menu bar controller and main process"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "open-grammar-daemon"
+path = "src/main.rs"
+
+[dependencies]
+open-grammar-core = { path = "../open-grammar-core" }
+open-grammar-capture = { path = "../open-grammar-capture" }
+open-grammar-model = { path = "../open-grammar-model" }
+open-grammar-ui = { path = "../open-grammar-ui" }
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+clap = { workspace = true, features = ["derive"] }

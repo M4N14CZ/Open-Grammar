@@ -1,0 +1,10 @@
+[package]
+name = "open-grammar-capture"
+description = "Open-Grammar OS text capture layer (Windows/macOS/Linux accessibility)"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+open-grammar-core = { path = "../open-grammar-core" }
+anyhow = { workspace = true }
+thiserror = { workspace = true }
